@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+
+<html lang="fa" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ایران پانل | فروشگاه محصولات ساختمانی</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
+    * {
+
+      font-family: 'Vazirmatn', sans-serif;
+
+    }
+
+    body {
+
+      background: #f8fafc;
+
+    }
+
+    .hero {
+
+      background: linear-gradient(120deg, #101f38, #29496b);
+
+    }
+
+    .product-card {
+
+      transition: 0.3s;
+
+    }
+
+    .product-card:hover {
+
+      transform: translateY(-6px);
+
+      box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+    .category-btn.active {
+
+      background: #172e4d;
+
+      color: white;
+
+      border-color: #172e4d;
+
+    }
+
+  </style>
+
+</head>
+
+<body class="text-slate-800">
+
+  <!-- HEADER -->
+
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+
+    <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+
+      <a href="#" class="text-2xl font-extrabold text-blue-950">
+
+        ایران <span class="text-amber-500">پانل</span>
+
+      </a>
+
+      <nav class="hidden md:flex gap-8 text-sm font-medium">
+
+        <a href="#" class="hover:text-amber-500">صفحه اصلی</a>
+
+        <a href="#products" class="hover:text-amber-500">محصولات</a>
+
+        <a href="#about" class="hover:text-amber-500">درباره ما</a>
+
+        <a href="#contact" class="hover:text-amber-500">تماس با ما</a>
+
+      </nav>
+
+      <a href="tel:09134465129"
+
+        class="bg-amber-500 text-white px-5 py-3 rounded-xl text-sm font-bold">
+
+        تماس با فروشگاه
+
+      </a>
+
+    </div>
+
+  </header>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero text-white">
+
+    <div class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+
+      <div>
+
+        <span class="text-amber-400 font-bold">
+
+          فروش تخصصی مصالح ساختمانی
+
+        </span>
+
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-relaxed mt-5">
+
+          کیفیتی که
+
+          <span class="text-amber-400">ساختمان</span>
+
+          شما به آن نیاز دارد
+
+        </h1>
+
+        <p class="text-slate-300 leading-9 mt-5">
+
+          عرضه انواع گچ‌برگ، سازه‌های فلزی، اتصالات و تجهیزات سقف کاذب
+
+          با کیفیت مناسب و قیمت رقابتی.
+
+        </p>
+
+        <a href="#products"
+
+          class="inline-block mt-8 bg-amber-500 hover:bg-amber-600 px-8 py-4 rounded-xl font-bold">
+
+          مشاهده محصولات
+
+        </a>
+
+      </div>
+
+      <div class="rounded-3xl overflow-hidden shadow-2xl">
+
+        <img
+
+          src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1000"
+
+          alt="ساختمان مدرن"
+
+          class="w-full h-80 object-cover">
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FEATURES -->
+
+  <section class="max-w-7xl mx-auto px-5 py-12 grid grid-cols-2 md:grid-cols-4 gap-5">
+
+    <div class="bg-white p-6 rounded-2xl text-center shadow-sm">
+
+      <div class="text-3xl">🏗️</div>
+
+      <h3 class="font-bold mt-3">تنوع محصولات</h3>
+
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl text-center shadow-sm">
+
+      <div class="text-3xl">⭐</div>
+
+      <h3 class="font-bold mt-3">کیفیت مناسب</h3>
+
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl text-center shadow-sm">
+
+      <div class="text-3xl">💰</div>
+
+      <h3 class="font-bold mt-3">قیمت رقابتی</h3>
+
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl text-center shadow-sm">
+
+      <div class="text-3xl">📞</div>
+
+      <h3 class="font-bold mt-3">پشتیبانی تلفنی</h3>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUCTS -->
+
+  <section id="products" class="max-w-7xl mx-auto px-5 py-16">
+
+    <div class="text-center mb-10">
+
+      <span class="text-amber-600 font-bold">
+
+        محصولات فروشگاه
+
+      </span>
+
+      <h2 class="text-3xl font-extrabold text-blue-950 mt-3">
+
+        محصولات ما
+
+      </h2>
+
+      <p class="text-slate-500 mt-3">
+
+        محصولات مورد نیاز پروژه ساختمانی خود را انتخاب کنید.
+        </p>
+
+    </div>
+
+    <!-- SEARCH -->
+
+    <div class="max-w-xl mx-auto mb-8">
+
+      <input
+
+        id="search"
+
+        type="text"
+
+        placeholder="جستجوی نام محصول..."
+
+        class="w-full border border-slate-200 rounded-xl p-4 outline-none focus:border-amber-500">
+
+    </div>
+
+    <!-- CATEGORIES -->
+
+    <div class="flex flex-wrap justify-center gap-3 mb-10">
+
+      <button data-category="همه"
+
+        class="category-btn active border px-6 py-3 rounded-xl">
+
+        همه محصولات
+
+      </button>
+
+      <button data-category="گچ‌برگ"
+
+        class="category-btn bg-white border px-6 py-3 rounded-xl">
+
+        گچ‌برگ
+
+      </button>
+
+      <button data-category="سازه فلزی"
+
+        class="category-btn bg-white border px-6 py-3 rounded-xl">
+
+        سازه فلزی
+
+      </button>
+
+      <button data-category="اتصالات"
+
+        class="category-btn bg-white border px-6 py-3 rounded-xl">
+
+        اتصالات
+
+      </button>
+
+    </div>
+
+    <!-- PRODUCT LIST -->
+
+    <div id="product-list"
+
+      class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section id="about" class="bg-white py-16">
+
+    <div class="max-w-5xl mx-auto px-6 text-center">
+
+      <h2 class="text-3xl font-extrabold text-blue-950">
+
+        درباره فروشگاه ایران پانل
+
+      </h2>
+
+      <p class="text-slate-600 leading-9 mt-6">
+
+        فروشگاه ایران پانل با هدف عرضه محصولات باکیفیت ساختمانی،
+
+        ارائه انواع گچ‌برگ، سازه و اتصالات سقف کاذب فعالیت می‌کند.
+
+        ما تلاش می‌کنیم تجربه خریدی آسان و مطمئن برای مشتریان فراهم کنیم.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <footer id="contact" class="bg-slate-950 text-white py-14">
+
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+
+      <div>
+
+        <h2 class="text-2xl font-extrabold">
+
+          ایران <span class="text-amber-400">پانل</span>
+
+        </h2>
+
+        <p class="text-slate-400 mt-5 leading-8">
+
+          همراه شما در تأمین محصولات ساختمانی و تجهیزات سقف کاذب.
+
+        </p>
+
+      </div>
+
+      <div>
+
+        <h3 class="font-bold text-lg mb-5">
+
+          ارتباط با ما
+
+        </h3>
+
+        <p class="text-slate-300 mb-4">
+
+          تلفن: 09134465129
+
+        </p>
+
+        <a href="tel:09134465129"
+
+          class="inline-block bg-amber-500 px-6 py-3 rounded-xl font-bold">
+
+          تماس با فروشگاه
+
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="text-center text-slate-500 mt-12 border-t border-slate-800 pt-6">
+
+      تمامی حقوق محفوظ است.
+
+    </div>
+
+  </footer>
+
+  <!-- JAVASCRIPT PRODUCTS -->
+
+  <script>
+
+    const products = [
+
+      {
+
+        name: "گچ‌برگ باتیس",
+
+        category: "گچ‌برگ",
+
+        price: "استعلام قیمت",
+
+        image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600"
+
+      },
+
+      {
+
+        name: "سازه F47",
+
+        category: "سازه فلزی",
+
+        price: "استعلام قیمت",
+
+        image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600"
+
+      },
+
+      {
+
+        name: "نبشی L25",
+
+        category: "اتصالات",
+
+        price: "استعلام قیمت",
+
+        image: "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=600"
+
+      },
+
+      {
+
+        name: "اتصال براکت",
+
+        category: "اتصالات",
+
+        price: "استعلام قیمت",
+
+        image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600"
+
+      },
+
+      {
+
+        name: "سازه U36",
+
+        category: "سازه فلزی",
+
+        price: "استعلام قیمت",
+
+        image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=600"
+
+      }
+
+    ];
+
+    const productList = document.getElementById("product-list");
+
+    const searchInput = document.getElementById("search");
+
+    const categoryButtons = document.querySelectorAll(".category-btn");
+
+    let selectedCategory = "همه";
+
+    // DISPLAY PRODUCTS
+
+    function showProducts() {
+
+      const searchValue = searchInput.value.trim().toLowerCase();
+
+      const filtered = products.filter(product => {
+
+        const matchesCategory =
+
+          selectedCategory === "همه" ||
+
+          product.
+          category === selectedCategory;
+
+        const matchesSearch =
+
+          product.name.toLowerCase().includes(searchValue) ||
+
+          product.category.toLowerCase().includes(searchValue);
+
+        return matchesCategory && matchesSearch;
+
+      });
+
+      if (filtered.length === 0) {
+
+        productList.innerHTML = `
+
+          <p class="text-center col-span-full py-10 text-slate-500">
+
+            محصولی پیدا نشد.
+
+          </p>
+
+        `;
+
+        return;
+
+      }
+
+      productList.innerHTML = filtered.map(product => `
+
+        <div class="product-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100">
+
+          <img
+
+            src="${product.image}"
+
+            alt="${product.name}"
+
+            class="w-full h-52 object-cover">
+
+          <div class="p-5">
+
+            <span class="text-amber-600 text-sm font-bold">
+
+              ${product.category}
+
+            </span>
+
+            <h3 class="text-xl font-bold mt-3">
+
+              ${product.name}
+
+            </h3>
+
+            <div class="flex justify-between items-center mt-6">
+
+              <span class="font-bold text-blue-950">
+
+                ${product.price}
+
+              </span>
+
+              <a href="tel:09134465129"
+
+                class="bg-blue-950 text-white px-4 py-3 rounded-xl text-sm">
+
+                استعلام قیمت
+
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      `).join("");
+
+    }
+
+    // FILTER CATEGORIES
+
+    categoryButtons.forEach(button => {
+
+      button.addEventListener("click", () => {
+
+        selectedCategory = button.dataset.category;
+
+        categoryButtons.forEach(item => {
+
+          item.classList.remove("active");
+
+        });
+
+        button.classList.add("active");
+
+        showProducts();
+
+      });
+
+    });
+
+    // SEARCH PRODUCTS
+
+    searchInput.addEventListener("input", showProducts);
+
+    // INITIAL DISPLAY
+
+    showProducts();
+
+  </script>
+
+</body>
+
+</html>
